@@ -79,9 +79,9 @@ function Login() {
     handleLoginMutation({ email, password });
   };
 
-  const handleGoogleLogin = () => {
-    window.location.href = `${server_addr}/auth/google`;
-  };
+  // const handleGoogleLogin = () => {
+  //   window.location.href = `${server_addr}/auth/google`;
+  // };
 
   return (
     <div className="bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 flex items-center justify-center px-4 py-12">
@@ -288,7 +288,7 @@ function Login() {
           </div>
 
           {/* Google Login Button */}
-          <button
+         {/* <button
             onClick={handleGoogleLogin}
             disabled={loading}
             className="w-full flex items-center justify-center px-4 py-3 border border-gray-200 rounded-xl 
@@ -318,7 +318,7 @@ function Login() {
               />
             </svg>
             Continue with Google
-          </button>
+          </button> */}
 
           {/* Sign Up Link */}
           <div className="text-center pt-4 border-t border-gray-100">

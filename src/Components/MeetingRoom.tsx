@@ -8,8 +8,8 @@ function MeetingRoom() {
 
   useEffect(() => {
     const initMeeting = async () => {
-      const appID = 984474632;
-      const serverSecret = "c766227ff9548d6d4bd0efc28e5ca5a6";
+      const appID = 1305916555;
+      const serverSecret = "217f6ccdcb2ff494813b2b63dc940626";
       const kitToken = ZegoUIKitPrebuilt.generateKitTokenForTest(
         appID,
         serverSecret,
